@@ -1,0 +1,303 @@
+{
+  "name": "CCROP_HIPOTECAS",
+  "displayName": "CCROP - Hipotecas",
+  "description": "Custom object for tracking mortgage applications (Hipotecas) from CCROP system.",
+  "folderId": "18520",
+  "identifierFieldName": "Email1",
+  "fields": [
+    {
+      "name": "Email1",
+      "displayName": "Email Address",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Email1"
+    },
+    {
+      "name": "Credito1",
+      "displayName": "Código de Crédito",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Credito1"
+    },
+    {
+      "name": "Empresa1",
+      "displayName": "Empresa",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Empresa1"
+    },
+    {
+      "name": "TipoMoneda1",
+      "displayName": "Tipo de Moneda",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "TipoMoneda1"
+    },
+    {
+      "name": "MontoOriginal1",
+      "displayName": "Monto Original",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "MontoOriginal1"
+    },
+    {
+      "name": "SaldoActivo1",
+      "displayName": "Saldo Activo",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "SaldoActivo1"
+    },
+    {
+      "name": "CapitalAtrAde1",
+      "displayName": "Capital Atrasado/Adelantado",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "CapitalAtrAde1"
+    },
+    {
+      "name": "InteresesAcumulado1",
+      "displayName": "Intereses Acumulados",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "InteresesAcumulado1"
+    },
+    {
+      "name": "TotalAtraso1",
+      "displayName": "Total en Atraso",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "TotalAtraso1"
+    },
+    {
+      "name": "SumaCuotaMes1",
+      "displayName": "Suma Cuota Mes",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "SumaCuotaMes1"
+    },
+    {
+      "name": "Status1",
+      "displayName": "Status",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "Status1"
+    },
+    {
+      "name": "Instancia1",
+      "displayName": "Instancia",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "Instancia1"
+    },
+    {
+      "name": "InstanciaRiesgo1",
+      "displayName": "Instancia de Riesgo",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "InstanciaRiesgo1"
+    },
+    {
+      "name": "CuotasMesesAtr1",
+      "displayName": "Cuotas/Meses Atrasados",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "CuotasMesesAtr1"
+    },
+    {
+      "name": "DiasAtraso1",
+      "displayName": "Días de Atraso",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "DiasAtraso1"
+    },
+    {
+      "name": "Ponente1",
+      "displayName": "Ponente ID",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "Ponente1"
+    },
+    {
+      "name": "DescPonente1",
+      "displayName": "Descripción Ponente",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "DescPonente1"
+    },
+    {
+      "name": "TasaInt1",
+      "displayName": "Tasa de Interés",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "TasaInt1"
+    },
+    {
+      "name": "Nombre1",
+      "displayName": "Nombre del Cliente",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Nombre1"
+    },
+    {
+      "name": "PrimerApellido1",
+      "displayName": "Primer Apellido",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "PrimerApellido1"
+    },
+    {
+      "name": "SegundoApellido1",
+      "displayName": "Segundo Apellido",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "SegundoApellido1"
+    },
+    {
+      "name": "Genero1",
+      "displayName": "Género",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Genero1"
+    },
+    {
+      "name": "Direccion1",
+      "displayName": "Dirección",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Direccion1"
+    },
+    {
+      "name": "Zona1",
+      "displayName": "Zona",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "Zona1"
+    },
+    {
+      "name": "Colonia1",
+      "displayName": "Colonia",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Colonia1"
+    },
+    {
+      "name": "Localidad1",
+      "displayName": "Localidad",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Localidad1"
+    },
+    {
+      "name": "Depto1",
+      "displayName": "Departamento",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Depto1"
+    },
+    {
+      "name": "Telefono1",
+      "displayName": "Teléfono 1",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Telefono1"
+    },
+    {
+      "name": "Telefono2",
+      "displayName": "Teléfono 2",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Telefono2"
+    },
+    {
+      "name": "Email2",
+      "displayName": "Email Adicional 2",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Email2"
+    },
+    {
+      "name": "Email3",
+      "displayName": "Email Adicional 3",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Email3"
+    },
+    {
+      "name": "Email4",
+      "displayName": "Email Adicional 4",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Email4"
+    },
+    {
+      "name": "TipoDocCodeudor1",
+      "displayName": "Tipo Documento Codeudor",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "TipoDocCodeudor1"
+    },
+    {
+      "name": "NoDocCodeudor1",
+      "displayName": "No. Documento Codeudor",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "NoDocCodeudor1"
+    },
+    {
+      "name": "NombreCodeudor1",
+      "displayName": "Nombre del Codeudor",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "NombreCodeudor1"
+    },
+    {
+      "name": "CodigoFrecuenciaC1",
+      "displayName": "Código Frecuencia Capital",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "CodigoFrecuenciaC1"
+    },
+    {
+      "name": "DescFrecuenciaC1",
+      "displayName": "Descripción Frecuencia Capital",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "DescFrecuenciaC1"
+    },
+    {
+      "name": "CodigoFrecuenciaI1",
+      "displayName": "Código Frecuencia Interés",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "CodigoFrecuenciaI1"
+    },
+    {
+      "name": "DescFrecuenciaI1",
+      "displayName": "Descripción Frecuencia Interés",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "DescFrecuenciaI1"
+    },
+    {
+      "name": "SigPagoCapital1",
+      "displayName": "Siguiente Pago Capital",
+      "dataType": "date",
+      "displayType": "text",
+      "internalName": "SigPagoCapital1"
+    },
+    {
+      "name": "SigPagoInt1",
+      "displayName": "Siguiente Pago Interés",
+      "dataType": "date",
+      "displayType": "text",
+      "internalName": "SigPagoInt1"
+    },
+    {
+      "name": "State1",
+      "displayName": "Estado de Procesamiento",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "State1"
+    }
+  ]
+}

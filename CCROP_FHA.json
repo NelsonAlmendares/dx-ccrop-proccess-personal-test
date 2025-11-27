@@ -1,0 +1,254 @@
+{
+  "name": "CCROP_FHA",
+  "displayName": "CCROP - FHA Loans",
+  "description": "Custom object for tracking FHA loan applications from CCROP system.",
+  "folderId": "18520",
+  "identifierFieldName": "Email1",
+  "fields": [
+    {
+      "name": "Email1",
+      "displayName": "Email Address",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Email1"
+    },
+    {
+      "name": "Creditos1",
+      "displayName": "Código de Crédito",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Creditos1"
+    },
+    {
+      "name": "CodigoPrestamo1",
+      "displayName": "Código de Préstamo",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "CodigoPrestamo1"
+    },
+    {
+      "name": "Deudor1",
+      "displayName": "Nombre del Deudor",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Deudor1"
+    },
+    {
+      "name": "SaldoCapital1",
+      "displayName": "Saldo Capital",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "SaldoCapital1"
+    },
+    {
+      "name": "MesesEnMora1",
+      "displayName": "Meses en Mora",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "MesesEnMora1"
+    },
+    {
+      "name": "Estatus1",
+      "displayName": "Estatus",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Estatus1"
+    },
+    {
+      "name": "NombreProyecto1",
+      "displayName": "Nombre del Proyecto",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "NombreProyecto1"
+    },
+    {
+      "name": "DireccionInmueble1",
+      "displayName": "Dirección del Inmueble",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "DireccionInmueble1"
+    },
+    {
+      "name": "Constructor1",
+      "displayName": "Constructor",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Constructor1"
+    },
+    {
+      "name": "TasaInteres1",
+      "displayName": "Tasa de Interés",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "TasaInteres1"
+    },
+    {
+      "name": "FechaUltimaCuotaPagada1",
+      "displayName": "Fecha Última Cuota Pagada",
+      "dataType": "date",
+      "displayType": "text",
+      "internalName": "FechaUltimaCuotaPagada1"
+    },
+    {
+      "name": "CuotaNivelada1",
+      "displayName": "Cuota Nivelada",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "CuotaNivelada1"
+    },
+    {
+      "name": "ValorHipoteca1",
+      "displayName": "Valor de Hipoteca",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "ValorHipoteca1"
+    },
+    {
+      "name": "NIT1",
+      "displayName": "NIT",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "NIT1"
+    },
+    {
+      "name": "DPI1",
+      "displayName": "DPI",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "DPI1"
+    },
+    {
+      "name": "CedulaDeudor1",
+      "displayName": "Cédula del Deudor",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "CedulaDeudor1"
+    },
+    {
+      "name": "FechaVigencia1",
+      "displayName": "Fecha de Vigencia",
+      "dataType": "date",
+      "displayType": "text",
+      "internalName": "FechaVigencia1"
+    },
+    {
+      "name": "FechaVencPrestamo1",
+      "displayName": "Fecha Vencimiento Préstamo",
+      "dataType": "date",
+      "displayType": "text",
+      "internalName": "FechaVencPrestamo1"
+    },
+    {
+      "name": "Codeudor1",
+      "displayName": "Codeudor",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Codeudor1"
+    },
+    {
+      "name": "CasoFHA1",
+      "displayName": "Caso FHA",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "CasoFHA1"
+    },
+    {
+      "name": "Plazo1",
+      "displayName": "Plazo (Meses)",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "Plazo1"
+    },
+    {
+      "name": "Telefono1",
+      "displayName": "Teléfono",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Telefono1"
+    },
+    {
+      "name": "Departamento1",
+      "displayName": "Departamento",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Departamento1"
+    },
+    {
+      "name": "Municipio1",
+      "displayName": "Municipio",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Municipio1"
+    },
+    {
+      "name": "IngresoMensualDeudor1",
+      "displayName": "Ingreso Mensual Deudor",
+      "dataType": "numeric",
+      "displayType": "text",
+      "internalName": "IngresoMensualDeudor1"
+    },
+    {
+      "name": "FuenteIngresoDeudor1",
+      "displayName": "Fuente de Ingreso",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "FuenteIngresoDeudor1"
+    },
+    {
+      "name": "Sector1",
+      "displayName": "Sector",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Sector1"
+    },
+    {
+      "name": "ActividadEconomica1",
+      "displayName": "Actividad Económica",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "ActividadEconomica1"
+    },
+    {
+      "name": "CuentaAhorros1",
+      "displayName": "Cuenta de Ahorros",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "CuentaAhorros1"
+    },
+    {
+      "name": "Email2",
+      "displayName": "Email Adicional 2",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Email2"
+    },
+    {
+      "name": "Email3",
+      "displayName": "Email Adicional 3",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "Email3"
+    },
+    {
+      "name": "FechaNacimientoDeudor1",
+      "displayName": "Fecha Nacimiento Deudor",
+      "dataType": "date",
+      "displayType": "text",
+      "internalName": "FechaNacimientoDeudor1"
+    },
+    {
+      "name": "SexoDeudor1",
+      "displayName": "Sexo del Deudor",
+      "dataType": "text",
+      "displayType": "text",
+      "internalName": "SexoDeudor1"
+    },
+    {
+      "name": "State1",
+      "displayName": "Estado de Procesamiento",
+      "dataType": "number",
+      "displayType": "text",
+      "internalName": "State1"
+    }
+  ]
+}
